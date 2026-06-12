@@ -221,8 +221,8 @@ This is a portfolio project, but suggestions are welcome! Feel free to open an i
 
 **Your Name**
 
-- GitHub: [@yourusername](https://github.com/Bhavyanshjain2304)
-- LinkedIn: [Your LinkedIn](www.linkedin.com/in/bhavyanshjain)
+- GitHub: [Bhavyansh Jain](https://github.com/Bhavyanshjain2304)
+- LinkedIn: [Bhavyansh Jain](www.linkedin.com/in/bhavyanshjain)
 
 ## 🌟 Acknowledgments
 
